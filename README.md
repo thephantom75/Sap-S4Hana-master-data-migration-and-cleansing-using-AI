@@ -1,1 +1,2 @@
 # Sap-S4Hana-master-data-migration-and-cleansing-using-AI
+As it is not yet public, it has no downloads, GitHub activity or external users to report. The gap it aims to fill is practical: in bilingual material data, near-identical items are easy to miss, and duplicates can carry through into a new SAP system. I am building it for use in an S/4HANA implementation, and I plan to release it so that other teams with Arabic/English data can use and improve it.
